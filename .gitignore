@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.*
+*.log
+*.pem
+*.p12
+*.pfx
+*.p8
+*.cer
+*.provisionprofile
+*.key
+coverage/
+preferences.json
+
+# Local build artifacts & personal backups (not part of the source)
+electron-v*.zip
+*.bak
+*.bak-*
+coord-debug.log
+docs/demo/*.mp4
